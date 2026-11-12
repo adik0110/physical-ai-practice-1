@@ -1,0 +1,29 @@
+эксперимент,параметры,захватов,эпизодов,success_rate,средняя_награда,лог
+Эксп. 1 (in-domain),—,10,10,10,1502.7,results/runs/exp1_indomain.log
+Эксп. 2,"cube_x=0.15, cube_y=0.1",0,10,0,334.3,results/runs/exp2_x0.15_y0.1.log
+Эксп. 2,"cube_x=0.25, cube_y=0.15",0,10,0,417.6,results/runs/exp2_x0.25_y0.15.log
+Эксп. 2,"cube_x=0.7, cube_y=0.0",10,10,10,1503.0,results/runs/exp2_x0.7_y0.0.log
+Эксп. 2,"cube_x=0.8, cube_y=0.15",10,10,10,1396.6,results/runs/exp2_x0.8_y0.15.log
+Эксп. 2,"cube_x=0.82, cube_y=0.16",10,10,10,1364.1,results/runs/exp2_x0.82_y0.16.log
+Эксп. 2,"cube_x=0.84, cube_y=0.17",9,10,8,1251.6,results/runs/exp2_x0.84_y0.17.log
+Эксп. 2,"cube_x=0.86, cube_y=0.18",9,10,8,1206.1,results/runs/exp2_x0.86_y0.18.log
+Эксп. 2,"cube_x=0.88, cube_y=0.19",8,10,4,732.4,results/runs/exp2_x0.88_y0.19.log
+Эксп. 2,"cube_x=0.885, cube_y=0.185",4,10,4,692.0,results/runs/exp2_x0.885_y0.185.log
+Эксп. 2,"cube_x=0.885, cube_y=0.19",4,10,3,675.0,results/runs/exp2_x0.885_y0.19.log
+Эксп. 2,"cube_x=0.89, cube_y=0.19",3,10,2,561.3,results/runs/exp2_x0.89_y0.19.log
+Эксп. 2,"cube_x=0.89, cube_y=0.195",1,10,0,447.4,results/runs/exp2_x0.89_y0.195.log
+Эксп. 2,"cube_x=0.89, cube_y=0.2",0,10,0,436.3,results/runs/exp2_x0.89_y0.2.log
+Эксп. 2,"cube_x=0.895, cube_y=0.2",0,10,0,421.8,results/runs/exp2_x0.895_y0.2.log
+Эксп. 2,"cube_x=0.9, cube_y=0.2",0,10,0,447.4,results/runs/exp2_x0.9_y0.2.log
+Эксп. 2,"cube_x=0.95, cube_y=0.25",0,10,0,319.4,results/runs/exp2_x0.95_y0.25.log
+Эксп. 2,"cube_x=1.0, cube_y=0.3",0,10,0,179.9,results/runs/exp2_x1.0_y0.3.log
+"Эксп. 2, итог (SR ≈ base/2)","cube_x=0.885, cube_y=0.185",4,10,4,692.0,results/runs/exp2_final_x0.885_y0.185.log
+Эксп. 3,obs_noise=0.02,7,10,5,971.2,results/runs/exp3_noise0.02.log
+Эксп. 3,obs_noise=0.025,6,10,4,867.3,results/runs/exp3_noise0.025.log
+Эксп. 3,obs_noise=0.03,4,10,1,612.3,results/runs/exp3_noise0.03.log
+Эксп. 3,obs_noise=0.035,3,10,2,620.3,results/runs/exp3_noise0.035.log
+Эксп. 3,obs_noise=0.04,2,10,0,443.4,results/runs/exp3_noise0.04.log
+Эксп. 3,obs_noise=0.05,1,10,0,411.0,results/runs/exp3_noise0.05.log
+Эксп. 3,obs_noise=0.1,0,10,0,428.4,results/runs/exp3_noise0.1.log
+Эксп. 3,obs_noise=0.2,0,10,0,316.9,results/runs/exp3_noise0.2.log
+"Эксп. 3, итог (SR ≈ base/2)",obs_noise=0.0275,5,10,4,981.8,results/runs/exp3_final_noise0.0275.log

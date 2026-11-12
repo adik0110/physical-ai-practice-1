@@ -210,3 +210,6 @@ __marimo__/
 logs/
 *.mp4
 *.pt
+
+# macOS
+.DS_Store
